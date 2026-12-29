@@ -5,7 +5,7 @@
 ## Prerequisites
 
 - A BrowserStack account (sign up for a free trial [here](https://www.browserstack.com/users/sign_up))
-- Python 3.8 or later
+- Python 3.10 or later (tested on 3.11)
 
 ## Setup
 
