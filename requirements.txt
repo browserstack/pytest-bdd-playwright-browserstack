@@ -1,0 +1,5 @@
+playwright
+pytest
+pytest-playwright
+pytest-bdd
+browserstack-sdk @ https://sdk-assets.browserstack.com/python/browserstack_sdk-latest.tar.gz
